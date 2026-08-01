@@ -1,0 +1,8 @@
+{
+  "name": "enterprise/helpdesk-sla-automation-symfony-blade-v2026-b50",
+  "description": "Customer Helpdesk & Automated SLA Engine - PHP / Symfony 7 & Twig/Blade Templates",
+  "type": "project",
+  "require": {
+    "php": "^8.2"
+  }
+}
